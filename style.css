@@ -1,0 +1,45 @@
+body {
+    font-family: Arial;
+    background-image: url("https://ap-south-1.graphassets.com/cmdpk61eo00do08l54vb2d7wl/cmcyst5p00tud08o7171353uk");
+}
+
+.container {
+    width: 400px;
+    margin: 60px auto;
+    border-radius: 10px;
+    text-align: center;
+}
+
+input, select {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    background: #667eea;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Splash */
+#splash {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    width: 60%;
+}
+
+#splash.hide {
+    opacity: 0;
+    transition: 0.5s;
+}

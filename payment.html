@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<script>
+// 🔒 Protect page
+if (localStorage.getItem("isLoggedIn") !== "true") {
+    window.location.href = "login.html";
+}
+</script>
+
+<div class="container">
+
+    <h1>💳 Payment</h1>
+
+    <div id="paymentSection">
+        <p>Total Amount: ₹<span id="amount"></span></p>
+        <button onclick="payNow()">Pay Now</button>
+    </div>
+
+    <div id="receipt" style="display:none;">
+        <h2>🧾 Receipt</h2>
+
+        <p><b>ID:</b> <span id="rid"></span></p>
+        <p><b>Name:</b> <span id="rname"></span></p>
+        <p><b>Email:</b> <span id="remail"></span></p>
+        <p><b>Room:</b> <span id="rroom"></span></p>
+        <p><b>Days:</b> <span id="rdays"></span></p>
+        <p><b>Total:</b> ₹<span id="rtotal"></span></p>
+
+        <button onclick="window.print()">Print</button>
+    </div>
+
+</div>
+
+<script src="payment.js"></script>
+</body>
+</html>
